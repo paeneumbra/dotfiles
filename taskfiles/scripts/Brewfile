@@ -101,23 +101,17 @@ cask 'microsoft-teams'
 cask 'obsidian'
 cask 'raycast'
 cask 'slack'
-cask 'spotify', args: { require_sha: false }
 cask 'stillcolor' # Disable dithering in monitors
-cask 'ticktick'
-cask 'visual-studio-code'
-cask 'vivaldi'
 cask 'zen'
 
 # Under test
 cask 'appcleaner'
 cask 'jdk-mission-control'
 cask 'visualvm'
-brew 'graphviz'
 cask 'claude-code@latest'
 brew 'kcat'
 brew 'gh'
 brew 'acli'
-brew 'umputun/apps/revdiff'
 brew 'mole' # https://github.com/tw93/Mole
 
 # Python: managed by pip, pipx, pyenv and uv
@@ -137,13 +131,10 @@ brew 'mole' # https://github.com/tw93/Mole
 # works when installed from docker.com
 # cask 'docker'
 
-# AI
-# Replace ollama by ollama-app for UI
-# brew 'ollama'
-# cask 'ollama-app'
-# brew 'rtk'
-
 # Unused
 # cask 'insomnia'
 # cask 'wezterm'
 # cask 'alacritty'
+# cask 'visual-studio-code'
+# cask 'spotify', args: { require_sha: false }
+# cask 'vivaldi'
