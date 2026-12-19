@@ -1,7 +1,7 @@
 {
   "currentThemeName": "custom",
   "currentThemeCategory": "registry",
-  "customThemeFile": "/home/vimes/.config/dms/themes/tokyoNight/theme.json",
+  "customThemeFile": "/home/vimes/.config/dms/themes/tokyoNightDark/theme.json",
   "registryThemeVariants": {
     "flexoki": "magenta"
   },
@@ -319,7 +319,11 @@
         {
           "id": "runningApps",
           "enabled": true,
-          "runningAppsCompactMode": true
+          "runningAppsCompactMode": true,
+          "runningAppsGroupByApp": false,
+          "runningAppsCurrentWorkspace": false,
+          "runningAppsOtherWorkspaces": false,
+          "runningAppsCurrentMonitor": false
         }
       ],
       "centerWidgets": [
@@ -379,7 +383,10 @@
           "enabled": true,
           "showBrightnessIcon": false,
           "showBatteryIcon": true,
-          "showVpnIcon": false
+          "showVpnIcon": false,
+          "showIdleInhibitorIcon": false,
+          "showDoNotDisturbIcon": false,
+          "scrollEnabled": true
         },
         {
           "id": "systemTray",
@@ -733,10 +740,10 @@
   "popupTransparency": 1,
   "blurForegroundLayers": true,
   "foregroundLayerTransparency": 1,
-  "blurLayerOutlineOpacity": 0.12,
+  "blurLayerOutlineOpacity": 0.2,
   "blurBorderEnabled": true,
   "blurBorderOpacity": 1,
-  "blurBorderColor": "primary",
+  "blurBorderColor": "outline",
   "blurEnabled": false,
   "blurBorderSeeded": true,
   "blurStrength": 0,
@@ -776,5 +783,7 @@
   "clipboardClickToPaste": true,
   "clipboardSize": "medium",
   "clipboardUseOverlayLayer": false,
-  "appPickerViewMode": "list"
+  "appPickerViewMode": "list",
+  "controlCenterIconScale": 1,
+  "controlCenterTileColorMode": "primary"
 }

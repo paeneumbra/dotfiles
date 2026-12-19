@@ -4,11 +4,6 @@
     "trigger": ":",
     "noTrigger": false
   },
-  "niriWindows": {
-    "enabled": false,
-    "trigger": "@",
-    "noTrigger": false
-  },
   "dankBatteryAlerts": {
     "enabled": true
   },
@@ -17,9 +12,6 @@
     "selectedDeviceId": ""
   },
   "dankLauncherKeys": {
-    "enabled": true
-  },
-  "voxtype": {
     "enabled": true
   },
   "dankAsusControlCenter": {

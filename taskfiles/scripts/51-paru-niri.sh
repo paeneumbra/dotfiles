@@ -16,12 +16,9 @@ PKGS=(
   cava
   nwg-look
   rofi
-  # quickshell+dms
   dgop
   cliphist
-  # replaced by dms
-  # wpaperd
-  # waybar
+  wtype
 )
 
 echo "Installing packages"
@@ -32,12 +29,14 @@ for PKG in "${PKGS[@]}"; do
 done
 
 PARUPKGS=(
-  # quickshell+dms
-  quickshell-git
+  # DMS
+  dux-shell
+  dux-qt-runtime
+  dux-search-bin
+  dux-icons
+  dux-gop
   adw-gtk-theme
-  dms-shell-bin
   matugen-git
-  dsearch-bin
   qt6ct-kde
   journalctl-desktop-notification
 )
