@@ -22,7 +22,7 @@ wheels = [
 
 [[package]]
 name = "dotfiles"
-version = "9.0.22"
+version = "9.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "click" },

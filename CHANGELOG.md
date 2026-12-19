@@ -1,5 +1,20 @@
 # Changelog
 
+## v9.1.0 (2026-12-19)
+
+### 🚀 New Feature
+
+- **dms**: Bump dms and update niri config
+
+### 🧹 Chore
+
+- **dms**: cleanup installation files
+- **niri**: clipboard binds for super instead of ctrl
+- **zsh**: cleanup zsh
+- **prek**: bump prek plugins
+- **nvim**: bump neovim
+- **taskfiles**: drop keyboard service
+
 ## v9.0.22 (2026-11-10)
 
 ### 🧹 Chore
