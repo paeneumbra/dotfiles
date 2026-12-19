@@ -1,0 +1,7 @@
+binds {
+    Mod+A repeat=false hotkey-overlay-title="Select all" { spawn "wtype" "-M" "ctrl" "-k" "a" "-m" "ctrl"; }
+    Mod+C repeat=false hotkey-overlay-title="Universal copy" { spawn "~/.config/niri/scripts/clipboard.sh" "c"; }
+    Mod+V repeat=false hotkey-overlay-title="Universal paste" { spawn "~/.config/niri/scripts/clipboard.sh" "v"; }
+    Mod+X repeat=false hotkey-overlay-title="Universal cut" { spawn "wtype" "-M" "ctrl" "-k" "x" "-m" "ctrl"; }
+    Mod+Ctrl+V repeat=false hotkey-overlay-title="Clipboard manager" { spawn "dms" "ipc" "call" "clipboard" "toggle"; }
+}

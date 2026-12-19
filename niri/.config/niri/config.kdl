@@ -27,6 +27,7 @@ screenshot-path "~/Pictures/ss_%Y%m%d%H%M%S.png"
 
 include "binds.kdl"
 include "environment.kdl"
+include "clipboardbinds.kdl"
 
 // DMS Include Configs
 include "dms/layout.kdl"
