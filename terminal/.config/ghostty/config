@@ -3,7 +3,8 @@ font-family = "Iosevka Nerd Font"
 font-size = 16
 font-style = Medium
 
-# Appearance
+# Window Configuration
+window-theme = ghostty
 window-padding-x = 10
 window-padding-y = 1,10
 window-decoration = false
@@ -21,6 +22,7 @@ shell-integration-features = true
 cursor-style = block
 cursor-style-blink = true
 cursor-click-to-move = true
+copy-on-select = true
 
 # Keybindings
 keybind = alt+shift+r=reload_config

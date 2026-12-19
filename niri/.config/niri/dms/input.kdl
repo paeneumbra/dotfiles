@@ -10,7 +10,16 @@ input {
     touchpad {
         tap
         accel-speed 0.0
-        natural-scroll
+        click-method "clickfinger"
         dwt
+        scroll-method "two-finger"
+        drag false
+    }
+    keyboard {
+        xkb {
+            layout "us"
+        }
+        repeat-delay 200
+        repeat-rate 25
     }
 }

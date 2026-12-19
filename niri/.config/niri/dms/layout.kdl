@@ -4,17 +4,19 @@
 // ! PLACE YOUR CUSTOM CONFIGURATION ELSEWHERE !
 
 layout {
+    gaps 16
+
     border {
-        width 2
+        width 3
     }
 
     focus-ring {
-        width 2
+        width 3
     }
 }
 
 window-rule {
-    geometry-corner-radius 5
+    geometry-corner-radius 15
     clip-to-geometry true
     tiled-state true
     draw-border-with-background false
@@ -27,10 +29,15 @@ layer-rule {
 }
 
 window-rule {
-    match app-id="^(dev.duxlabs.shell|com.danklinux.dms)$"
+    match app-id="^(dev.duxlabs.shell|com.danklinux.dms|dev.duxlabs.files|dev.duxlabs.calendar)$"
     background-effect {
         xray false
     }
 }
 
 // bar-xray off
+
+layer-rule {
+    match namespace="^dms:notification-popup$"
+    block-out-from "screencast"
+}

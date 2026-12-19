@@ -1,7 +1,4 @@
 {
-  "asusControlCenter": {
-    "enabled": true
-  },
   "emojiLauncher": {
     "enabled": true,
     "trigger": ":",
@@ -24,5 +21,9 @@
   },
   "voxtype": {
     "enabled": true
+  },
+  "dankAsusControlCenter": {
+    "enabled": true,
+    "showBatteryIcon": false
   }
 }
