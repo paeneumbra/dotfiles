@@ -71,9 +71,9 @@ binds {
     Mod+Shift+B { set-window-height "+10%"; }
 
     // Others
-    Mod+Z repeat=false { toggle-overview; }
-    Mod+Q repeat=false { close-window; }
-    Mod+T       { toggle-window-floating; }
+    Mod+Ctrl+Z repeat=false { toggle-overview; }
+    Mod+Ctrl+Q repeat=false { close-window; }
+    Mod+Ctrl+T { toggle-window-floating; }
     Mod+Shift+T { switch-focus-between-floating-and-tiling; }
 
     // Applications such as remote-desktop clients and software KVM switches may
