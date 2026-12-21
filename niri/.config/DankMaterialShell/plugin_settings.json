@@ -17,5 +17,8 @@
   "dankAsusControlCenter": {
     "enabled": true,
     "showBatteryIcon": false
+  },
+  "dankNotepadModule": {
+    "enabled": true
   }
 }
