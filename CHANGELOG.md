@@ -1,5 +1,13 @@
 # Changelog
 
+## v9.1.1 (2026-12-21)
+
+### 🧹 Chore
+
+- **lms**: Add lmstudio
+- **dux**: add syntax notepad plugin
+- **niri**: update binds
+
 ## v9.1.0 (2026-12-19)
 
 ### 🚀 New Feature
