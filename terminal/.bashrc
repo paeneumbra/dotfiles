@@ -53,6 +53,9 @@ eval "$(pyenv init - path)"
 # Other
 export PATH="$PATH:$HOME/.local/bin"
 
+# LM Studio CLI (lms)
+export PATH="$PATH:/home/vimes/.lmstudio/bin"
+
 # MUST BE AT EOF FOR SDKMAN TO WORK
 export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"

@@ -69,6 +69,9 @@ if test -d "$HOME/.sdkman"
     fish_add_path --prepend (find "$HOME/.sdkman/candidates/scala/current/bin" -maxdepth 0)
 end
 
+# LM Studio CLI (lms)
+set -gx PATH $PATH /home/vimes/.lmstudio/bin
+
 fish_vi_key_bindings
 
 # End of file required
