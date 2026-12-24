@@ -1,5 +1,11 @@
 # Changelog
 
+## v9.1.2 (2026-12-24)
+
+### 🧹 Chore
+
+- **brew**: cleanup brewfile
+
 ## v9.1.1 (2026-12-21)
 
 ### 🧹 Chore
