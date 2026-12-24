@@ -1,5 +1,12 @@
 # Changelog
 
+## v9.1.3 (2026-12-24)
+
+### 🧹 Chore
+
+- **brew**: refresh brewfile
+- **brew**: clean brew doctor recommendation
+
 ## v9.1.2 (2026-12-24)
 
 ### 🧹 Chore
