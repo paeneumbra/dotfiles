@@ -108,6 +108,9 @@ cask 'appcleaner'
 cask 'jdk-mission-control'
 cask 'visualvm'
 cask 'claude-code@latest'
+cask 'handy'
+cask 'headlamp'
+cask 'zed'
 brew 'kcat'
 brew 'gh'
 brew 'acli'
@@ -131,6 +134,7 @@ brew 'mole' # https://github.com/tw93/Mole
 # cask 'docker'
 
 # Unused
+# cask 'google-chrome'
 # cask 'insomnia'
 # cask 'wezterm'
 # cask 'alacritty'
